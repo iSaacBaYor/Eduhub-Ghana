@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Donate — Education Hub Ghana</title>
+  <meta name="description" content="Support Education Hub Ghana's work — books, stationery, school bags, and learning resources for children across Ghana." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="brand" aria-label="Education Hub Ghana home">
+        <span class="brand__mark">EH</span>
+        <span>
+          <span class="brand__name">Education <span>Hub</span> Ghana</span><br />
+          <span class="brand__tag">Quality Education for Every Child</span>
+        </span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav">
+        <a href="index.html">Who We Are</a>
+        <a href="what-we-do.html">What We Do</a>
+        <a href="programs.html">Programs</a>
+        <a href="initiatives.html">Initiatives</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="donate.html" class="btn btn--gold active">Donate</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="crumbs"><a href="index.html">Home</a> / Donate</div>
+      <span class="eyebrow">Support Our Work</span>
+      <h1>Every contribution opens a classroom door</h1>
+      <p>
+        Your donation funds books, stationery, eco-friendly school bags, learning resources,
+        and youth programmes for children across Ghana.
+      </p>
+    </div>
+  </section>
+
+  <!-- ======================= IMPACT ======================= -->
+  <section class="section">
+    <div class="container">
+      <div class="text-center reveal">
+        <span class="eyebrow">Your Impact</span>
+        <h2>What your donation makes possible</h2>
+      </div>
+      <div class="grid grid--3" style="margin-top:48px;">
+        <div class="card reveal text-center">
+          <div class="card__icon" style="margin-inline:auto;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          </div>
+          <h3>Learning Materials</h3>
+          <p>Books, stationery, and reading resources that help children stay in school and learn with confidence.</p>
+        </div>
+        <div class="card reveal text-center" data-delay="1">
+          <div class="card__icon" style="margin-inline:auto;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          </div>
+          <h3>School Bags &amp; Supplies</h3>
+          <p>Eco-friendly school bags and essential supplies that remove practical barriers to education.</p>
+        </div>
+        <div class="card reveal text-center" data-delay="2">
+          <div class="card__icon" style="margin-inline:auto;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          </div>
+          <h3>Youth &amp; Research</h3>
+          <p>Academy programmes, spelling bees, mentorship, and data collection that powers evidence-based advocacy.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= DONATE ======================= -->
+  <section class="section section--alt">
+    <div class="container split">
+      <div class="reveal">
+        <span class="eyebrow">Make a Donation</span>
+        <h2>Choose an amount</h2>
+        <p>
+          Select a preset amount or enter your own. Donations are accepted via
+          <strong>Mobile Money</strong> and <strong>Bank Transfer</strong> — contact us after
+          sending to receive confirmation and a receipt.
+        </p>
+        <ul class="split__list">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+            Mobile Money (MTN / Vodafone / AirtelTigo)
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+            Bank transfer to our official account
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+            In-kind donations: books, stationery, bags
+          </li>
+        </ul>
+        <p style="margin-top:22px;">
+          <a href="mailto:educationhubghana@gmail.com" class="btn btn--primary">Email Us to Donate</a>
+        </p>
+      </div>
+      <div class="card reveal" data-delay="1">
+        <h3>Donation details</h3>
+        <form id="donate-form" style="display:grid; gap:14px; margin-top:20px;">
+          <div class="grid grid--3" style="gap:10px;" id="amount-row">
+            <button type="button" class="filter-btn amount-btn" data-amount="50">GH₵ 50</button>
+            <button type="button" class="filter-btn amount-btn" data-amount="100">GH₵ 100</button>
+            <button type="button" class="filter-btn amount-btn" data-amount="250">GH₵ 250</button>
+            <button type="button" class="filter-btn amount-btn" data-amount="500">GH₵ 500</button>
+            <button type="button" class="filter-btn amount-btn" data-amount="1000">GH₵ 1,000</button>
+            <button type="button" class="filter-btn amount-btn" data-amount="custom">Custom</button>
+          </div>
+          <input id="custom-amount" type="number" min="1" placeholder="Custom amount (GH₵)" style="padding:13px 16px; border-radius:12px; border:1px solid var(--line); font-family:inherit; display:none;" />
+          <input required type="text" placeholder="Your name" style="padding:13px 16px; border-radius:12px; border:1px solid var(--line); font-family:inherit;" />
+          <input required type="email" placeholder="Email address" style="padding:13px 16px; border-radius:12px; border:1px solid var(--line); font-family:inherit;" />
+          <input type="text" placeholder="Phone / MoMo number (optional)" style="padding:13px 16px; border-radius:12px; border:1px solid var(--line); font-family:inherit;" />
+          <textarea rows="3" placeholder="Message or dedication (optional)" style="padding:13px 16px; border-radius:12px; border:1px solid var(--line); font-family:inherit; resize:vertical;"></textarea>
+          <button type="submit" class="btn btn--primary" style="justify-content:center;">Continue to Donate</button>
+        </form>
+        <p style="font-size:.82rem; color:var(--muted); margin-top:14px;">
+          After submitting, we'll email you our Mobile Money number and bank details to complete your donation.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= TRUST ======================= -->
+  <section class="section">
+    <div class="container">
+      <div class="cta-band reveal">
+        <h2>Prefer to give in kind?</h2>
+        <p>New books, stationery, and eco-friendly school bags are always welcome. Contact us to arrange a drop-off or pickup in Greater Accra.</p>
+        <a href="mailto:educationhubghana@gmail.com" class="btn btn--primary">Get In Touch</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="index.html" class="brand" style="margin-bottom:16px;">
+            <span class="brand__mark">EH</span>
+            <span class="brand__name" style="color:#fff;">Education <span style="color:var(--gold-400);">Hub</span> Ghana</span>
+          </a>
+          <p>A youth-driven organisation advancing inclusive, equitable, and quality education across Ghana.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="index.html">Who We Are</a></li>
+            <li><a href="what-we-do.html">What We Do</a></li>
+            <li><a href="programs.html">Programs</a></li>
+            <li><a href="initiatives.html">Initiatives</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="donate.html">Donate</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Focus Areas</h4>
+          <ul>
+            <li><a href="programs.html">Research &amp; Advocacy</a></li>
+            <li><a href="programs.html">Literacy &amp; Learning</a></li>
+            <li><a href="programs.html">Youth Empowerment</a></li>
+            <li><a href="programs.html">Partnerships &amp; Community</a></li>
+            <li><a href="programs.html">School Support</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li>Greater Accra, Ghana</li>
+            <li><a href="mailto:educationhubghana@gmail.com">educationhubghana@gmail.com</a></li>
+            <li><a href="donate.html">Support our work</a></li>
+            <li><a href="initiatives.html">Volunteer with us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 Education Hub Ghana. All rights reserved.</span>
+        <span>Made with care in Ghana</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    const customInput = document.getElementById("custom-amount");
+    document.querySelectorAll(".amount-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".amount-btn").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        const isCustom = btn.dataset.amount === "custom";
+        customInput.style.display = isCustom ? "block" : "none";
+        if (isCustom) customInput.required = true; else customInput.required = false;
+      });
+    });
+    document.getElementById("donate-form").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const active = document.querySelector(".amount-btn.active");
+      const amt = active ? active.dataset.amount : "";
+      this.innerHTML = '<p style="text-align:center; padding:24px 0; color:var(--green-700); font-weight:600;">Thank you' + (amt && amt !== 'custom' ? ' for your interest in donating GH₵ ' + amt : '') + '! We\'ll email you our Mobile Money &amp; bank details shortly.</p>';
+    });
+  </script>
+</body>
+</html>
