@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Donate — Education Hub Ghana</title>
   <meta name="description" content="Support Education Hub Ghana's work — books, stationery, school bags, and learning resources for children across Ghana." />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=5" />
 </head>
 <body>
 
@@ -27,7 +27,8 @@
         <a href="programs.html">Programs</a>
         <a href="initiatives.html">Initiatives</a>
         <a href="gallery.html">Gallery</a>
-        <a href="donate.html" class="btn btn--gold active">Donate</a>
+        <a href="contact.html">Contact</a>
+        <a href="donate.html" class="btn btn--orange active">Donate</a>
       </nav>
     </div>
   </header>
@@ -81,12 +82,12 @@
   <section class="section section--alt">
     <div class="container split">
       <div class="reveal">
-        <span class="eyebrow">Make a Donation</span>
-        <h2>Choose an amount</h2>
+        <span class="eyebrow">Donate</span>
+        <h2 class="text-orange">Send a donation inquiry</h2>
         <p>
-          Select a preset amount or enter your own. Donations are accepted via
-          <strong>Mobile Money</strong> and <strong>Bank Transfer</strong> — contact us after
-          sending to receive confirmation and a receipt.
+          Use the form to tell us how you'd like to support Education Hub Ghana. Donations are
+          accepted via <strong>Mobile Money</strong> and <strong>Bank Transfer</strong> — after you
+          send the inquiry, we'll reply with our payment details and next steps.
         </p>
         <ul class="split__list">
           <li>
@@ -95,7 +96,7 @@
           </li>
           <li>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-            Bank transfer to our official account
+            Bank transfer — details shared securely by email
           </li>
           <li>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
@@ -103,29 +104,21 @@
           </li>
         </ul>
         <p style="margin-top:22px;">
-          <a href="mailto:educationhubghana@gmail.com" class="btn btn--primary">Email Us to Donate</a>
+          <a href="#donate-form" class="btn btn--orange">Open Donation Form</a>
         </p>
       </div>
-      <div class="card reveal" data-delay="1">
-        <h3>Donation details</h3>
-        <form id="donate-form" style="display:grid; gap:14px; margin-top:20px;">
-          <div class="grid grid--3" style="gap:10px;" id="amount-row">
-            <button type="button" class="filter-btn amount-btn" data-amount="50">GH₵ 50</button>
-            <button type="button" class="filter-btn amount-btn" data-amount="100">GH₵ 100</button>
-            <button type="button" class="filter-btn amount-btn" data-amount="250">GH₵ 250</button>
-            <button type="button" class="filter-btn amount-btn" data-amount="500">GH₵ 500</button>
-            <button type="button" class="filter-btn amount-btn" data-amount="1000">GH₵ 1,000</button>
-            <button type="button" class="filter-btn amount-btn" data-amount="custom">Custom</button>
-          </div>
-          <input id="custom-amount" type="number" min="1" placeholder="Custom amount (GH₵)" style="padding:13px 16px; border-radius:12px; border:1px solid var(--line); font-family:inherit; display:none;" />
-          <input required type="text" placeholder="Your name" style="padding:13px 16px; border-radius:12px; border:1px solid var(--line); font-family:inherit;" />
-          <input required type="email" placeholder="Email address" style="padding:13px 16px; border-radius:12px; border:1px solid var(--line); font-family:inherit;" />
-          <input type="text" placeholder="Phone / MoMo number (optional)" style="padding:13px 16px; border-radius:12px; border:1px solid var(--line); font-family:inherit;" />
-          <textarea rows="3" placeholder="Message or dedication (optional)" style="padding:13px 16px; border-radius:12px; border:1px solid var(--line); font-family:inherit; resize:vertical;"></textarea>
-          <button type="submit" class="btn btn--primary" style="justify-content:center;">Continue to Donate</button>
+      <div class="card card--static reveal" data-delay="1" id="donate-card">
+        <h3 class="text-orange">Donation inquiry</h3>
+        <form id="donate-form" class="form-grid" style="margin-top:20px;">
+          <input required name="name" class="form-control" type="text" placeholder="Your name" />
+          <input required name="email" class="form-control" type="email" placeholder="Email address" />
+          <input name="phone" class="form-control" type="text" placeholder="Phone / MoMo number (optional)" />
+          <input name="amount" class="form-control" type="text" inputmode="numeric" placeholder="Intended amount (GH₵, optional)" />
+          <textarea name="message" class="form-control" rows="4" placeholder="How would you like to support us? (optional)"></textarea>
+          <button type="submit" class="btn btn--orange" style="justify-content:center;">Send Donation Inquiry</button>
         </form>
-        <p style="font-size:.82rem; color:var(--muted); margin-top:14px;">
-          After submitting, we'll email you our Mobile Money number and bank details to complete your donation.
+        <p class="form-note">
+          This opens an email to <a href="mailto:educationhubghana@gmail.com">educationhubghana@gmail.com</a> with your details; we'll reply with Mobile Money and bank details.
         </p>
       </div>
     </div>
@@ -136,7 +129,7 @@
     <div class="container">
       <div class="cta-band reveal">
         <h2>Prefer to give in kind?</h2>
-        <p>New books, stationery, and eco-friendly school bags are always welcome. Contact us to arrange a drop-off or pickup in Greater Accra.</p>
+        <p>New books, stationery, and eco-friendly school bags are always welcome. Contact us to arrange a drop-off or pickup.</p>
         <a href="mailto:educationhubghana@gmail.com" class="btn btn--primary">Get In Touch</a>
       </div>
     </div>
@@ -160,6 +153,7 @@
             <li><a href="programs.html">Programs</a></li>
             <li><a href="initiatives.html">Initiatives</a></li>
             <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
             <li><a href="donate.html">Donate</a></li>
           </ul>
         </div>
@@ -176,10 +170,11 @@
         <div>
           <h4>Contact</h4>
           <ul>
-            <li>Greater Accra, Ghana</li>
+            <li>Ghana</li>
             <li><a href="mailto:educationhubghana@gmail.com">educationhubghana@gmail.com</a></li>
+            <li><a href="contact.html">Contact page</a></li>
+            <li><a href="contact.html">Volunteer / data inquiries</a></li>
             <li><a href="donate.html">Support our work</a></li>
-            <li><a href="initiatives.html">Volunteer with us</a></li>
           </ul>
         </div>
       </div>
@@ -190,23 +185,21 @@
     </div>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=2"></script>
   <script>
-    const customInput = document.getElementById("custom-amount");
-    document.querySelectorAll(".amount-btn").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        document.querySelectorAll(".amount-btn").forEach((b) => b.classList.remove("active"));
-        btn.classList.add("active");
-        const isCustom = btn.dataset.amount === "custom";
-        customInput.style.display = isCustom ? "block" : "none";
-        if (isCustom) customInput.required = true; else customInput.required = false;
-      });
-    });
     document.getElementById("donate-form").addEventListener("submit", function (e) {
       e.preventDefault();
-      const active = document.querySelector(".amount-btn.active");
-      const amt = active ? active.dataset.amount : "";
-      this.innerHTML = '<p style="text-align:center; padding:24px 0; color:var(--green-700); font-weight:600;">Thank you' + (amt && amt !== 'custom' ? ' for your interest in donating GH₵ ' + amt : '') + '! We\'ll email you our Mobile Money &amp; bank details shortly.</p>';
+      const data = new FormData(this);
+      const amount = (data.get("amount") || "").trim();
+      const subject = encodeURIComponent("Donation inquiry" + (amount ? " — GH₵ " + amount : ""));
+      const body = encodeURIComponent(
+        "Name: " + (data.get("name") || "") + "\n" +
+        "Email: " + (data.get("email") || "") + "\n" +
+        "Phone / MoMo: " + (data.get("phone") || "") + "\n" +
+        "Intended amount: " + (amount ? "GH₵ " + amount : "Not specified") + "\n\n" +
+        "Message:\n" + (data.get("message") || "")
+      );
+      window.location.href = "mailto:educationhubghana@gmail.com?subject=" + subject + "&body=" + body;
     });
   </script>
 </body>

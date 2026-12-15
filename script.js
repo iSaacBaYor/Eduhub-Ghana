@@ -12,18 +12,22 @@
   const toggle = document.querySelector(".nav-toggle");
   const nav = document.querySelector(".nav");
   if (toggle && nav) {
+    const closeNav = () => {
+      nav.classList.remove("open");
+      toggle.classList.remove("open");
+      toggle.setAttribute("aria-expanded", "false");
+      document.body.style.overflow = "";
+    };
     toggle.addEventListener("click", () => {
       const open = nav.classList.toggle("open");
       toggle.classList.toggle("open", open);
       toggle.setAttribute("aria-expanded", String(open));
+      document.body.style.overflow = open ? "hidden" : "";
     });
-    nav.querySelectorAll("a").forEach((a) =>
-      a.addEventListener("click", () => {
-        nav.classList.remove("open");
-        toggle.classList.remove("open");
-        toggle.setAttribute("aria-expanded", "false");
-      })
-    );
+    nav.querySelectorAll("a").forEach((a) => a.addEventListener("click", closeNav));
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && nav.classList.contains("open")) closeNav();
+    });
   }
 
   /* ---------- Scroll reveal ---------- */
@@ -54,7 +58,8 @@
     const tick = (now) => {
       const p = Math.min((now - start) / dur, 1);
       const eased = 1 - Math.pow(1 - p, 3);
-      el.textContent = Math.round(target * eased).toLocaleString() + suffix;
+      const value = Math.round(target * eased);
+      el.textContent = (el.hasAttribute("data-no-format") ? String(value) : value.toLocaleString()) + suffix;
       if (p < 1) requestAnimationFrame(tick);
     };
     requestAnimationFrame(tick);
@@ -120,15 +125,24 @@
       if (countEl) countEl.textContent = `${idx + 1} / ${visible.length}`;
     };
 
-    gItems.forEach((item) =>
+    gItems.forEach((item) => {
+      item.setAttribute("role", "button");
+      item.setAttribute("tabindex", "0");
+      item.setAttribute("aria-label", item.dataset.title ? "Open photo: " + item.dataset.title : "Open photo");
       item.addEventListener("click", () => {
         syncVisible();
         const pos = visible.indexOf(item);
         show(pos === -1 ? 0 : pos);
         lightbox.classList.add("open");
         document.body.style.overflow = "hidden";
-      })
-    );
+      });
+      item.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          item.click();
+        }
+      });
+    });
 
     lightbox.querySelector(".lightbox__close").addEventListener("click", close);
     lightbox.querySelector(".lightbox__nav--prev").addEventListener("click", () => show(idx - 1));
